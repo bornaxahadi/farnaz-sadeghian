@@ -1,23 +1,27 @@
-# Live site health and speed - 2026-12-15 20:56 UTC
+# Live site health and speed - 2026-12-16 12:56 UTC
 
-**Status: PROBLEM - 10 URL(s) failing**
+**Status: HEALTHY**
 
 | URL | HTTP | ms | KB |
 |---|---|---|---|
-| https://thirdskin.online/ | 0 | 30074 | 0 |
-| https://thirdskin.online/sitemap.xml | 0 | 30030 | 0 |
-| https://thirdskin.online/robots.txt | 0 | 30019 | 0 |
-| https://thirdskin.online/llms.txt | 0 | 30030 | 0 |
-| https://thirdskin.online/manifest.webmanifest | 0 | 30031 | 0 |
-| https://thirdskin.online/sw.js | 0 | 30031 | 0 |
-| https://thirdskin.online/media-kit.pdf | 0 | 30031 | 0 |
-| https://thirdskin.online/privacy/ | 0 | 30030 | 0 |
-| https://thirdskin.online/img/og-image.jpg | 0 | 30031 | 0 |
-| https://thirdskin.online/app.js | 0 | 30021 | 0 |
+| https://thirdskin.online/ | 200 | 641 | 211 |
+| https://thirdskin.online/sitemap.xml | 200 | 396 | 29 |
+| https://thirdskin.online/robots.txt | 200 | 316 | 0 |
+| https://thirdskin.online/llms.txt | 200 | 314 | 6 |
+| https://thirdskin.online/manifest.webmanifest | 200 | 304 | 0 |
+| https://thirdskin.online/sw.js | 200 | 313 | 0 |
+| https://thirdskin.online/media-kit.pdf | 200 | 941 | 1656 |
+| https://thirdskin.online/privacy/ | 200 | 281 | 4 |
+| https://thirdskin.online/img/og-image.jpg | 200 | 511 | 66 |
+| https://thirdskin.online/app.js | 200 | 450 | 48 |
 
 ## Lighthouse (home page)
 
 | | Perf | SEO | A11y | Best practices | LCP s | CLS | TBT ms | Page KB |
 |---|---|---|---|---|---|---|---|---|
-| mobile | error: Command '['npx', '--yes', 'lighthouse@12', 'https://thirdskin.online/', '--quiet', '--chrome-flags=--headless=new --no-sandbox', '--output=json', '--output-path=lh-mobile.json', '--only-categories=per |
-| desktop | error: Command '['npx', '--yes', 'lighthouse@12', 'https://thirdskin.online/', '--quiet', '--chrome-flags=--headless=new --no-sandbox', '--output=json', '--output-path=lh-desktop.json', '--only-categories=pe |
+| mobile | 84 | 100 | 92 | 100 | 1.72 | 0.002 | 591 | 337 |
+| desktop | 100 | 100 | 92 | 100 | 0.33 | 0.016 | 0 | 527 |
+
+Audits below 90 (mobile): forced-reflow-insight, max-potential-fid, meta-viewport, network-dependency-tree-insight, target-size, total-blocking-time
+
+Audits below 90 (desktop): color-contrast, meta-viewport, network-dependency-tree-insight
