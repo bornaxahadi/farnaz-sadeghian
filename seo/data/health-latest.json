@@ -1,87 +1,87 @@
 {
-  "checked_at": "2026-12-18T07:26:36+00:00",
+  "checked_at": "2026-12-19T07:08:36+00:00",
   "healthy": true,
   "checks": [
     {
       "url": "https://thirdskin.online/",
       "status": 200,
-      "ms": 816,
+      "ms": 673,
       "bytes": 216082,
       "final": "https://thirdskin.online/"
     },
     {
       "url": "https://thirdskin.online/sitemap.xml",
       "status": 200,
-      "ms": 387,
+      "ms": 417,
       "bytes": 29727,
       "final": "https://thirdskin.online/sitemap.xml"
     },
     {
       "url": "https://thirdskin.online/robots.txt",
       "status": 200,
-      "ms": 293,
+      "ms": 301,
       "bytes": 472,
       "final": "https://thirdskin.online/robots.txt"
     },
     {
       "url": "https://thirdskin.online/llms.txt",
       "status": 200,
-      "ms": 286,
+      "ms": 318,
       "bytes": 6368,
       "final": "https://thirdskin.online/llms.txt"
     },
     {
       "url": "https://thirdskin.online/manifest.webmanifest",
       "status": 200,
-      "ms": 287,
+      "ms": 308,
       "bytes": 515,
       "final": "https://thirdskin.online/manifest.webmanifest"
     },
     {
       "url": "https://thirdskin.online/sw.js",
       "status": 200,
-      "ms": 385,
+      "ms": 307,
       "bytes": 894,
       "final": "https://thirdskin.online/sw.js"
     },
     {
       "url": "https://thirdskin.online/media-kit.pdf",
       "status": 200,
-      "ms": 892,
+      "ms": 943,
       "bytes": 1696100,
       "final": "https://thirdskin.online/media-kit.pdf"
     },
     {
       "url": "https://thirdskin.online/privacy/",
       "status": 200,
-      "ms": 286,
+      "ms": 363,
       "bytes": 4122,
       "final": "https://thirdskin.online/privacy/"
     },
     {
       "url": "https://thirdskin.online/img/og-image.jpg",
       "status": 200,
-      "ms": 477,
+      "ms": 519,
       "bytes": 68032,
       "final": "https://thirdskin.online/img/og-image.jpg"
     },
     {
       "url": "https://thirdskin.online/app.js",
       "status": 200,
-      "ms": 437,
+      "ms": 453,
       "bytes": 49887,
       "final": "https://thirdskin.online/app.js"
     }
   ],
   "lighthouse": {
     "mobile": {
-      "performance": 79,
+      "performance": 84,
       "seo": 100,
       "accessibility": 92,
       "best_practices": 100,
-      "lcp_s": 1.81,
+      "lcp_s": 1.72,
       "cls": 0.002,
-      "tbt_ms": 873,
+      "tbt_ms": 596,
       "page_kb": 337,
       "failed": [
         "forced-reflow-insight",
@@ -97,7 +97,7 @@
       "seo": 100,
       "accessibility": 92,
       "best_practices": 100,
-      "lcp_s": 0.33,
+      "lcp_s": 0.32,
       "cls": 0.016,
       "tbt_ms": 0,
       "page_kb": 527,
