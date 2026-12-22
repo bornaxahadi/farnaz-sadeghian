@@ -1,27 +1,23 @@
-# Live site health and speed - 2026-12-21 07:59 UTC
+# Live site health and speed - 2026-12-22 08:07 UTC
 
-**Status: HEALTHY**
+**Status: PROBLEM - 10 URL(s) failing**
 
 | URL | HTTP | ms | KB |
 |---|---|---|---|
-| https://thirdskin.online/ | 200 | 866 | 211 |
-| https://thirdskin.online/sitemap.xml | 200 | 549 | 29 |
-| https://thirdskin.online/robots.txt | 200 | 404 | 0 |
-| https://thirdskin.online/llms.txt | 200 | 380 | 6 |
-| https://thirdskin.online/manifest.webmanifest | 200 | 383 | 0 |
-| https://thirdskin.online/sw.js | 200 | 417 | 0 |
-| https://thirdskin.online/media-kit.pdf | 200 | 1271 | 1656 |
-| https://thirdskin.online/privacy/ | 200 | 427 | 4 |
-| https://thirdskin.online/img/og-image.jpg | 200 | 658 | 66 |
-| https://thirdskin.online/app.js | 200 | 639 | 48 |
+| https://thirdskin.online/ | 0 | 30070 | 0 |
+| https://thirdskin.online/sitemap.xml | 0 | 30031 | 0 |
+| https://thirdskin.online/robots.txt | 0 | 30031 | 0 |
+| https://thirdskin.online/llms.txt | 0 | 30031 | 0 |
+| https://thirdskin.online/manifest.webmanifest | 0 | 30030 | 0 |
+| https://thirdskin.online/sw.js | 0 | 30008 | 0 |
+| https://thirdskin.online/media-kit.pdf | 0 | 30024 | 0 |
+| https://thirdskin.online/privacy/ | 0 | 30031 | 0 |
+| https://thirdskin.online/img/og-image.jpg | 0 | 30031 | 0 |
+| https://thirdskin.online/app.js | 0 | 30031 | 0 |
 
 ## Lighthouse (home page)
 
 | | Perf | SEO | A11y | Best practices | LCP s | CLS | TBT ms | Page KB |
 |---|---|---|---|---|---|---|---|---|
-| mobile | 79 | 100 | 92 | 100 | 1.77 | 0.002 | 840 | 337 |
-| desktop | 100 | 100 | 92 | 100 | 0.32 | 0.016 | 0 | 527 |
-
-Audits below 90 (mobile): forced-reflow-insight, max-potential-fid, meta-viewport, network-dependency-tree-insight, target-size, total-blocking-time
-
-Audits below 90 (desktop): color-contrast, meta-viewport, network-dependency-tree-insight
+| mobile | error: Command '['npx', '--yes', 'lighthouse@12', 'https://thirdskin.online/', '--quiet', '--chrome-flags=--headless=new --no-sandbox', '--output=json', '--output-path=lh-mobile.json', '--only-categories=per |
+| desktop | error: Command '['npx', '--yes', 'lighthouse@12', 'https://thirdskin.online/', '--quiet', '--chrome-flags=--headless=new --no-sandbox', '--output=json', '--output-path=lh-desktop.json', '--only-categories=pe |
