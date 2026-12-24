@@ -1,4 +1,4 @@
-# Live followers - 2026-12-24 17:57 Dubai
+# Live followers - 2026-12-25 02:58 Dubai
 
 | Platform | On site before | Live count found | Source | Result |
 |---|---|---|---|---|
