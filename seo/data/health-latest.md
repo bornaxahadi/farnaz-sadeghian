@@ -1,26 +1,26 @@
-# Live site health and speed - 2026-12-28 08:57 UTC
+# Live site health and speed - 2026-12-29 08:54 UTC
 
 **Status: HEALTHY**
 
 | URL | HTTP | ms | KB |
 |---|---|---|---|
-| https://thirdskin.online/ | 200 | 935 | 211 |
-| https://thirdskin.online/sitemap.xml | 200 | 589 | 29 |
-| https://thirdskin.online/robots.txt | 200 | 437 | 0 |
-| https://thirdskin.online/llms.txt | 200 | 424 | 6 |
-| https://thirdskin.online/manifest.webmanifest | 200 | 423 | 0 |
-| https://thirdskin.online/sw.js | 200 | 440 | 0 |
-| https://thirdskin.online/media-kit.pdf | 200 | 1341 | 1656 |
-| https://thirdskin.online/privacy/ | 200 | 450 | 4 |
-| https://thirdskin.online/img/og-image.jpg | 200 | 732 | 66 |
-| https://thirdskin.online/app.js | 200 | 662 | 48 |
+| https://thirdskin.online/ | 200 | 713 | 211 |
+| https://thirdskin.online/sitemap.xml | 200 | 388 | 29 |
+| https://thirdskin.online/robots.txt | 200 | 296 | 0 |
+| https://thirdskin.online/llms.txt | 200 | 295 | 6 |
+| https://thirdskin.online/manifest.webmanifest | 200 | 283 | 0 |
+| https://thirdskin.online/sw.js | 200 | 281 | 0 |
+| https://thirdskin.online/media-kit.pdf | 200 | 889 | 1656 |
+| https://thirdskin.online/privacy/ | 200 | 280 | 4 |
+| https://thirdskin.online/img/og-image.jpg | 200 | 491 | 66 |
+| https://thirdskin.online/app.js | 200 | 429 | 48 |
 
 ## Lighthouse (home page)
 
 | | Perf | SEO | A11y | Best practices | LCP s | CLS | TBT ms | Page KB |
 |---|---|---|---|---|---|---|---|---|
-| mobile | 88 | 100 | 92 | 100 | 1.56 | 0.002 | 464 | 337 |
-| desktop | 100 | 100 | 92 | 100 | 0.3 | 0.016 | 0 | 527 |
+| mobile | 84 | 100 | 92 | 100 | 1.74 | 0.002 | 611 | 337 |
+| desktop | 100 | 100 | 92 | 100 | 0.33 | 0.016 | 0 | 527 |
 
 Audits below 90 (mobile): forced-reflow-insight, max-potential-fid, meta-viewport, network-dependency-tree-insight, target-size, total-blocking-time
 
